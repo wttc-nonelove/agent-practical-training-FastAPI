@@ -1,0 +1,22 @@
+# Agent Practical Training · FastAPI 依赖
+# 安装：pip install -r requirements.txt
+# 版本为项目实际验证通过的环境版本（Python 3.13）
+
+# ---- Web 框架 ----
+fastapi==0.168.3
+uvicorn==0.58.0
+pydantic==2.14.4
+email-validator==2.4.0
+
+# ---- 环境变量 ----
+python-dotenv==1.2.4
+
+# ---- 大模型 SDK ----
+openai==3.74.1
+langchain==1.7.1
+langchain-core==1.9.6
+langchain-openai==1.8.11
+
+# ---- 前端与 HTTP 请求 ----
+streamlit==1.69.0
+requests==2.34.2

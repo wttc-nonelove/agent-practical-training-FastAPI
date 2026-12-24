@@ -56,13 +56,13 @@ FastAPI/
 ## 🧰 环境准备
 
 - Python 3.11+（开发环境：Anaconda + Python 3.13）
-- 主要依赖：
+- 安装依赖：
 
 ```bash
-pip install fastapi uvicorn python-dotenv openai langchain langchain-openai streamlit requests
+pip install -r requirements.txt
 ```
 
-开发时使用的主要版本：`fastapi 0.168.3`、`openai 3.74.1`、`langchain 1.7.1`、`langchain-openai 1.8.11`、`streamlit 1.69.0`、`python-dotenv 1.2.4`。
+主要版本已在 `requirements.txt` 中固定：`fastapi 0.168.3`、`uvicorn 0.58.0`、`openai 3.74.1`、`langchain 1.7.1`、`langchain-openai 1.8.11`、`streamlit 1.69.0`、`python-dotenv 1.2.4` 等。
 
 ---
 
