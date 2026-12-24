@@ -1,0 +1,39 @@
+# ========== 敏感信息（禁止提交） ==========
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# ========== Python ==========
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ========== 虚拟环境 ==========
+.venv/
+venv/
+env/
+.conda/
+
+# ========== IDE / 系统文件 ==========
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========== 日志与临时产物 ==========
+*.log
+logs/
+*.db
+*.sqlite3
+tmp/
