@@ -37,3 +37,6 @@ logs/
 *.db
 *.sqlite3
 tmp/
+
+# ========== 向量数据库（Chroma 本地持久化目录，测试库 chroma_db_test 等） ==========
+chroma_db*/
